@@ -1,0 +1,6 @@
+chatgpt:lienlac320@gmail.com  Minikokute@9x
+gemini:AIzaSyA_FUP50LNMnLLDxACAh43mGsJVSqyiBrM
+pass:12345
+model:gemini pro
+gmail:nvlongwa0012@gmail.com
+Pass:testNVlongWA
